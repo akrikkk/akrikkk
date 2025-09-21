@@ -10,6 +10,9 @@
 ## 📈 GitHub Статистика
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=akrikkk&show_icons=true&theme=radical)
 
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=akrikkk&layout=compact&theme=radical)
+
+
 ## 📫 Связаться со мной
 - 📧 Email: [akiril005@gmail.com]
 - 🌐 LinkedIn: [https://www.linkedin.com/in/artem-kirillov-34814a382](https://www.linkedin.com/in/artem-kirillov-34814a382)
